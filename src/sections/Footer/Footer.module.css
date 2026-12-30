@@ -58,6 +58,10 @@
   font-size: var(--fs-eyebrow);
 }
 
+.demo {
+  flex-basis: 100%;
+}
+
 .credit {
   color: var(--color-text);
   text-decoration: underline;

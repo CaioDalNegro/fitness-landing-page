@@ -135,6 +135,14 @@
   color: var(--color-text-muted);
 }
 
+/* ---------- Telas muito estreitas: botão mais compacto para o card caber na página ---------- */
+
+@media (max-width: 359px) {
+  .cta {
+    padding-inline: var(--space-2);
+  }
+}
+
 /* ---------- Desktop: 3 colunas com o destaque mais alto ---------- */
 
 @media (min-width: 1024px) {

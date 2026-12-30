@@ -31,6 +31,8 @@ function Contact() {
               {CONTACT.district}
               <br />
               {CONTACT.zip}
+              <br />
+              (endereço ilustrativo)
             </address>
           </div>
 
@@ -65,7 +67,7 @@ function Contact() {
               <li>
                 <a href={`mailto:${CONTACT.email}`} className={styles.channel}>
                   <Mail size={16} aria-hidden="true" />
-                  {CONTACT.email}
+                  {CONTACT.email} (ilustrativo)
                 </a>
               </li>
             </ul>
@@ -76,25 +78,30 @@ function Contact() {
             <BrandIcon icon={siWhatsapp} size={18} />
             Chamar no WhatsApp
           </Button>
+
+          <p className={styles.demo}>
+            Endereço, horários, e-mail e redes sociais ilustrativos. O telefone e o WhatsApp são do
+            desenvolvedor deste site.
+          </p>
         </div>
 
         {/*
           Mapa ilustrado em CSS em vez do iframe do Google Maps:
-          carrega instantaneamente e o link abre o mapa real no app do usuário
+          carrega instantaneamente e o link abre o Google Maps sem apontar para um endereço
         */}
         <a
           href={CONTACT.mapsUrl}
           target="_blank"
           rel="noopener noreferrer"
           className={styles.map}
-          aria-label="Abrir endereço da FORJA no Google Maps (abre em nova aba)"
+          aria-label="Abrir no Google Maps, endereço da FORJA ilustrativo (abre em nova aba)"
         >
           <span className={styles.mapPin} aria-hidden="true">
             <MapPin size={28} />
           </span>
           <span className={styles.mapCard}>
             <strong>FORJA Performance</strong>
-            {CONTACT.street}
+            {CONTACT.street} (endereço ilustrativo)
             <span className={styles.mapAction}>Abrir no Google Maps →</span>
           </span>
         </a>

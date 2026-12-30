@@ -1,0 +1,13 @@
+/* Faixa fixa no topo; o header fica logo abaixo dela */
+.notice {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: var(--z-header);
+  display: grid;
+  place-items: center;
+  height: var(--demo-notice-height);
+  background-color: var(--color-accent);
+  color: var(--color-on-accent);
+  font-size: var(--fs-eyebrow);
+  white-space: nowrap;
+}

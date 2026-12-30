@@ -34,13 +34,14 @@ function Testimonials() {
             eyebrow="Depoimentos"
             title="Quem treina, recomenda"
             titleId="depoimentos-title"
+            description="Depoimentos fictícios, criados para demonstração. Não são avaliações de clientes reais."
           />
 
           <p className={styles.score}>
             <span className={styles.scoreValue}>4,9</span>
             <span className={styles.scoreText}>
               <Rating />
-              Média de 380 avaliações no Google
+              Nota ilustrativa, sem avaliações reais
             </span>
           </p>
         </div>
@@ -65,6 +66,7 @@ function Testimonials() {
                   <span>
                     <span className={styles.name}>{name}</span>
                     <span className={styles.meta}>{meta}</span>
+                    <span className={styles.demo}>Depoimento fictício</span>
                   </span>
                 </figcaption>
               </figure>

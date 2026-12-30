@@ -4,8 +4,8 @@ import { NAV_LINKS } from '../../data/navigation';
 import { CONTACT, OPENING_HOURS } from '../../data/contact';
 import styles from './Footer.module.css';
 
-// Crédito de desenvolvimento: troque pelo seu nome e portfólio
-const DEVELOPER = { name: 'Seu Nome', url: 'https://github.com/' };
+// Crédito de desenvolvimento
+const DEVELOPER = { name: 'Caio Dal Negro', url: 'https://github.com/CaioDalNegro' };
 
 function Footer() {
   // Ano calculado na renderização: o rodapé nunca fica desatualizado
@@ -17,8 +17,8 @@ function Footer() {
         <div className={styles.brand}>
           <Logo />
           <p className={styles.tagline}>
-            Academia de performance na Vila Mariana. Treino com método, do primeiro dia ao seu
-            melhor resultado.
+            Academia de performance em São Paulo. Treino com método, do primeiro dia ao seu melhor
+            resultado.
           </p>
           <SocialLinks />
         </div>
@@ -40,7 +40,7 @@ function Footer() {
         <div>
           <h2 className={styles.title}>Contato</h2>
           <ul role="list" className={styles.links}>
-            <li>{CONTACT.street}</li>
+            <li>{CONTACT.street} (ilustrativo)</li>
             <li>
               <a href={CONTACT.phoneHref} className={styles.link}>
                 {CONTACT.phone}
@@ -48,7 +48,7 @@ function Footer() {
             </li>
             <li>
               <a href={`mailto:${CONTACT.email}`} className={styles.link}>
-                {CONTACT.email}
+                {CONTACT.email} (ilustrativo)
               </a>
             </li>
           </ul>
@@ -79,6 +79,10 @@ function Footer() {
           >
             {DEVELOPER.name}
           </a>
+        </p>
+        <p className={styles.demo}>
+          Site de demonstração: a academia é fictícia. Endereço, e-mail, horários, planos, números e
+          depoimentos são ilustrativos.
         </p>
       </div>
     </footer>

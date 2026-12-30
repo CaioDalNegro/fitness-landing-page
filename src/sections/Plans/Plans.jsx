@@ -65,7 +65,8 @@ function Plans() {
         </ul>
 
         <p className={styles.note}>
-          Valores por mês. Taxa de matrícula de R$ 59,90 nos planos Mensal e Anual.
+          Planos e valores ilustrativos. Valores por mês. Taxa de matrícula de R$ 59,90 nos planos
+          Mensal e Anual.
         </p>
       </div>
     </section>

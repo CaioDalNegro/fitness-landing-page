@@ -5,7 +5,7 @@
   gap: var(--space-6);
 }
 
-/* Nota média em destaque com estrelas e quantidade de avaliações */
+/* Nota média em destaque com estrelas e aviso de nota ilustrativa */
 .score {
   display: flex;
   align-items: center;
@@ -94,7 +94,8 @@
 }
 
 .name,
-.meta {
+.meta,
+.demo {
   display: block;
 }
 
@@ -105,6 +106,12 @@
 .meta {
   font-size: var(--fs-small);
   color: var(--color-text-muted);
+}
+
+.demo {
+  font-size: var(--fs-small);
+  font-weight: 700;
+  color: var(--color-accent);
 }
 
 /* ---------- Desktop ---------- */

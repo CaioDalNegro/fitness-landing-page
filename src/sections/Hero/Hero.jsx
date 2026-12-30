@@ -10,11 +10,11 @@ import hero2560 from '../../assets/images/hero-2560.webp';
 import heroPortrait720 from '../../assets/images/hero-portrait-720.webp';
 import heroPortrait1080 from '../../assets/images/hero-portrait-1080.webp';
 
-// Números de prova social exibidos abaixo dos CTAs
+// Números fictícios de prova social, exibidos abaixo dos CTAs
 const HERO_STATS = [
   { value: '+2.000', label: 'alunos ativos' },
   { value: '5h–23h', label: 'de segunda a sexta' },
-  { value: '4,9★', label: 'no Google' },
+  { value: '4,9★', label: 'nota média' },
 ];
 
 function Hero() {
@@ -70,11 +70,12 @@ function Hero() {
             </div>
           ))}
         </dl>
+        <p className={styles.statLabel}>Números ilustrativos.</p>
       </div>
 
       {/* Detalhe gráfico do desktop; decorativo, por isso oculto dos leitores de tela */}
       <p className={styles.sideNote} aria-hidden="true">
-        Desde 2014 — Vila Mariana, SP
+        Desde 2014 — São Paulo, SP
       </p>
     </section>
   );

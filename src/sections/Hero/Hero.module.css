@@ -5,7 +5,7 @@
   display: flex;
   align-items: flex-end;
   min-height: 100svh;
-  padding-block: calc(var(--header-height) + var(--space-7)) var(--space-7);
+  padding-block: calc(var(--top-offset) + var(--space-7)) var(--space-7);
   overflow: hidden;
 }
 
@@ -141,7 +141,7 @@
 
 @media (orientation: landscape) and (max-height: 500px) {
   .hero {
-    padding-block: calc(var(--header-height) + var(--space-4)) var(--space-5);
+    padding-block: calc(var(--top-offset) + var(--space-4)) var(--space-5);
   }
 
   .content {

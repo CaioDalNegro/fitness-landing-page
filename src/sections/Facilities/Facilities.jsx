@@ -19,7 +19,7 @@ function Facilities() {
             eyebrow="Estrutura"
             title="Espaço feito para treinar sério"
             titleId="estrutura-title"
-            description="Ambiente amplo, ventilado e organizado por áreas, para você treinar sem fila e sem improviso."
+            description="Ambiente amplo, ventilado e organizado por áreas, para você treinar sem fila e sem improviso. Números ilustrativos."
           />
 
           <dl className={styles.features}>

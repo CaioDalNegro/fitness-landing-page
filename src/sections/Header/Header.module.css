@@ -1,7 +1,7 @@
 /* Header fixo no topo, transparente enquanto está sobre o hero */
 .header {
   position: fixed;
-  inset: 0 0 auto;
+  inset: var(--demo-notice-height) 0 auto;
   z-index: var(--z-header);
 }
 
@@ -54,7 +54,7 @@
 
 .nav {
   position: fixed;
-  inset: var(--header-height) 0 0;
+  inset: var(--top-offset) 0 0;
   display: flex;
   flex-direction: column;
   justify-content: space-between;

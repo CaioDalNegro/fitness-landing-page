@@ -73,6 +73,8 @@
 
   /* ---------- Camadas e medidas fixas ---------- */
   --header-height: 4.5rem;
+  --demo-notice-height: 2rem;
+  --top-offset: calc(var(--demo-notice-height) + var(--header-height));
   --z-float: 90;
   --z-header: 100;
 }

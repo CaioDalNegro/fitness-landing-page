@@ -115,6 +115,27 @@
   }
 }
 
+/* ---------- Celular: card limitado à coluna do carrossel, sem cobrir o próximo ---------- */
+
+@media (max-width: 767px) {
+  .card {
+    width: 100%;
+  }
+
+  .ctaButton {
+    padding-inline: var(--space-2);
+  }
+}
+
+/* Celulares estreitos: texto e seta do botão continuam cabendo em uma linha */
+@media (max-width: 389px) {
+  .ctaButton {
+    padding-inline: var(--space-1);
+    font-size: 0.75rem;
+    letter-spacing: 0;
+  }
+}
+
 /* ---------- Tablet: grade de 2 colunas, sem carrossel ---------- */
 
 @media (min-width: 768px) {

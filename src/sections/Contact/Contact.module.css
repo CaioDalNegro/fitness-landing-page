@@ -77,6 +77,11 @@
   margin-top: var(--space-2);
 }
 
+.demo {
+  font-size: var(--fs-small);
+  color: var(--color-text-muted);
+}
+
 /* ---------- Mapa ilustrado ---------- */
 
 /*

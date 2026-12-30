@@ -1,7 +1,7 @@
 import { siFacebook, siInstagram, siTiktok } from 'simple-icons';
 
-// Número fictício no formato exigido pelo wa.me: país + DDD + número, só dígitos
-const WHATSAPP_NUMBER = '5511999999999';
+// Número do desenvolvedor no formato exigido pelo wa.me: país + DDD + número, só dígitos
+const WHATSAPP_NUMBER = '5516996322641';
 
 // Monta o link do WhatsApp com qualquer mensagem já preenchida
 export function buildWhatsAppUrl(message) {
@@ -13,15 +13,17 @@ export const WHATSAPP_URL = buildWhatsAppUrl(
   'Olá! Quero agendar minha aula experimental gratuita na FORJA.',
 );
 
-// Dados fictícios de contato, usados na seção Contato e no rodapé
+// Telefone do desenvolvedor; e-mail e endereço são fictícios. Usados na seção Contato e no rodapé
 export const CONTACT = {
-  phone: '(11) 99999-9999',
-  phoneHref: 'tel:+5511999999999',
-  email: 'contato@forjaperformance.com.br',
-  street: 'Rua Domingos de Morais, 1500',
-  district: 'Vila Mariana, São Paulo – SP',
-  zip: 'CEP 04010-100',
-  mapsUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('Rua Domingos de Morais, 1500, São Paulo')}`,
+  phone: '(16) 99632-2641',
+  phoneHref: 'tel:+5516996322641',
+  // .example é um domínio reservado (RFC 2606): nunca pertence a terceiros
+  email: 'contato@forja.example',
+  street: 'Rua Exemplo, 123',
+  district: 'Bairro Exemplo, São Paulo – SP',
+  zip: 'CEP 00000-000',
+  // Página inicial do Maps, sem busca: o endereço fictício não pode levar a um local real
+  mapsUrl: 'https://www.google.com/maps',
 };
 
 // Fonte única dos horários: os textos do site devem concordar com esta tabela

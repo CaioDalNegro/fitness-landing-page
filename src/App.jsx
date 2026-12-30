@@ -8,12 +8,14 @@ import Testimonials from './sections/Testimonials/Testimonials';
 import CtaBanner from './sections/CtaBanner/CtaBanner';
 import Contact from './sections/Contact/Contact';
 import Footer from './sections/Footer/Footer';
+import DemoNotice from './components/DemoNotice/DemoNotice';
 import WhatsAppFloat from './components/WhatsAppFloat/WhatsAppFloat';
 
 // Monta a página na ordem do funil: atenção → confiança → oferta → prova → ação
 function App() {
   return (
     <>
+      <DemoNotice />
       <Header />
       <main>
         <Hero />

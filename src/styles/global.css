@@ -1,7 +1,7 @@
-/* Rolagem suave nos links âncora, compensando a altura do header fixo */
+/* Rolagem suave nos links âncora, compensando a altura do aviso e do header fixos */
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: var(--header-height);
+  scroll-padding-top: var(--top-offset);
 }
 
 /* Cores e fonte base do site */
